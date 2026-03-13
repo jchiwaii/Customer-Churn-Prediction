@@ -1,0 +1,24 @@
+# Data (large files)
+data/
+models/
+submissions/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# CatBoost artifacts
+catboost_info/
